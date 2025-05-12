@@ -73,6 +73,7 @@ The system has three core modules:
 - FR6: System compares resume & JD and calculates score.
 - FR7: System displays matched/missing keywords.
 - FR8: Users can view/download feedback.
+- FR9:Users will be shown the key areas where they lack according to it system will suggest courses/materials regarding it.
 
 ## 3.2 Non-Functional Requirements
 
@@ -87,7 +88,7 @@ The system has three core modules:
 ## 4.1 User Interface
 - Resume upload form
 - Text box for job description
-- Result display: score, skill match
+- Result display: score, skill match,feedback
 - Login/register pages
 
 ## 4.2 Software Interfaces
