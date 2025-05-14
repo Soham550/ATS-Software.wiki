@@ -73,7 +73,8 @@ The system has three core modules:
 - FR6: System compares resume & JD and calculates score.
 - FR7: System displays matched/missing keywords.
 - FR8: Users can view/download feedback.
-- FR9:Users will be shown the key areas where they lack according to it system will suggest courses/materials regarding it.
+- FR9: The system shall analyze the resume text for grammar and spelling issues.
+- FR10: The system shall display Downloadable feedback report in pdf format.
 
 ## 3.2 Non-Functional Requirements
 
