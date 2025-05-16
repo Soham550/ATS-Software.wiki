@@ -65,26 +65,37 @@ The system has three core modules:
 
 ## 3.1 Functional Requirements
 
--FR1: The system shall allow users (students and recruiters) to register by providing a username, email, password, and role, and shall securely store their credentials.
--FR2: The system shall allow registered users to log in and log out securely, with proper session management and access control based on user roles.
--FR3: The system shall allow users to upload resumes in PDF or DOCX formats, with a file size limit of 5 MB.
--FR4: The system shall allow users to paste job descriptions into a text area or upload them as plain text files for analysis.
--FR5: The system shall parse uploaded resumes using NLP to extract structured information such as name, contact, education, work experience, and skills.
--FR6: The system shall extract relevant keywords and skill requirements from the job description using natural language processing.
--FR7: The system shall compare the parsed resume data with the job description and calculate an overall ATS compatibility score based on skills, experience, and education.
--FR8: The system shall display matched and missing keywords/skills in a user-friendly format and provide insights into what areas need improvement.
--FR9: The system shall analyze the resume text for grammar and spelling issues using a grammar checking tool and assign a grammar quality score.
--FR10: The system shall use AI to generate an improved version of the resume, correcting grammar, rephrasing weak content, and incorporating missing relevant keywords based on the job description.
--FR11: The system shall allow users to preview and download the AI-enhanced resume in an editable format such as `.docx`.
+**FR1**: The system shall allow users (students and recruiters) to register by providing a username, email, password, and role, and shall securely store their credentials.
+
+**FR2**: The system shall allow registered users to log in and log out securely, with proper session management and access control based on user roles.
+
+**FR3**: The system shall allow users to upload resumes in PDF or DOCX formats, with a file size limit of 5 MB.
+
+**FR4**: The system shall allow users to paste job descriptions into a text area or upload them as plain text files for analysis.
+
+**FR5**: The system shall parse uploaded resumes using NLP to extract structured information such as name, contact, education, work experience, and skills.
+
+**FR6**: The system shall extract relevant keywords and skill requirements from the job description using natural language processing.
+
+**FR7**: The system shall compare the parsed resume data with the job description and calculate an overall ATS compatibility score based on skills, experience, and education.
+
+**FR8**: The system shall display matched and missing keywords/skills in a user-friendly format and provide insights into what areas need improvement.
+
+**FR9**: The system shall analyze the resume text for grammar and spelling issues using a grammar checking tool and assign a grammar quality score.
+
+**FR10**: The system shall use AI to generate an improved version of the resume, correcting grammar, rephrasing weak content, and incorporating missing relevant keywords based on the job description.
+
+**FR11**: The system shall allow users to preview and download the AI-enhanced resume in an editable format such as `.docx`.
+
+---
 
 ## 3.2 Non-Functional Requirements
 
--NFR1: Score generation and resume improvement must be completed within 5 seconds of upload and submission.
--NFR2: The system should support at least 1,000 concurrent users without significant performance degradation.
--NFR3: The system must accept resume files up to 5MB in size in either PDF or DOCX formats.
--NFR4: The web application interface must be responsive and accessible on both desktop and mobile devices.
--NFR5: All user data, including uploaded documents and profile information, must be securely encrypted in transit and at rest.
-
+- **NFR1**: Score generation and resume improvement must be completed within 5 seconds of upload and submission.
+- **NFR2**: The system should support at least 1,000 concurrent users without significant performance degradation.
+- **NFR3**: The system must accept resume files up to 5MB in size in either PDF or DOCX formats.
+- **NFR4**: The web application interface must be responsive and accessible on both desktop and mobile devices.
+- **NFR5**: All user data, including uploaded documents and profile information, must be securely encrypted in transit and at rest.
 
 
 # 4. External Interfaces
