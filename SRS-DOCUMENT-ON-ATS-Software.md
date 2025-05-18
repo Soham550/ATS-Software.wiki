@@ -114,3 +114,29 @@ The system has three core modules:
 ## 4.3 Communication Interfaces
 - HTTPS for all requests
 - JWT for session handling
+
+# 5. System Architecture
+
+This section provides a visual representation of the internal and external components of the ATS system using Data Flow Diagrams and a Use Case Diagram and a flowchart
+
+---
+
+## 5.1 Data Flow Diagram (Level 0)
+
+The Level 0 DFD (Context Diagram) gives a high-level overview of the interaction between external entities (Student and Recruiter) and the ATS system.
+
+![DFD Level 0](https://github.com/user-attachments/assets/57b9ba4f-f0d5-4ecf-a772-e09d14d996ae)
+
+---
+
+## 5.2 Data Flow Diagram (Level 1)
+
+The Level 1 DFD breaks the ATS system into multiple sub-processes including resume parsing, grammar checking, JD analysis, scoring, feedback, and AI-based resume generation.
+
+![DFD Level 1](https://github.com/user-attachments/assets/50bf0492-6eef-42d6-8425-bd0da410d1ad)
+---
+
+## 5.3 Use Case Diagram
+
+The Use Case Diagram shows how actors (Student and Recruiter) interact with the system through key actions like uploading resumes, viewing scores, and downloading improved resumes.
+![Use Case](https://github.com/user-attachments/assets/b81ba031-edab-4279-bca0-90cafecf46f2)
