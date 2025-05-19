@@ -140,3 +140,6 @@ The Level 1 DFD breaks the ATS system into multiple sub-processes including resu
 
 The Use Case Diagram shows how actors (Student and Recruiter) interact with the system through key actions like uploading resumes, viewing scores, and downloading improved resumes.
 ![Use Case](https://github.com/user-attachments/assets/b81ba031-edab-4279-bca0-90cafecf46f2)
+## 5.4 Flow Chart Diagram
+It is a pictorial representation of an algorithm that increases the readability of the program
+![Screenshot 2025-05-19 155251](https://github.com/user-attachments/assets/76227faa-2abc-4e08-9d52-b4a91cd98e2e)
