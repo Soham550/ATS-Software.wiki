@@ -152,4 +152,5 @@ The Use Case Diagram shows how actors (Student and Recruiter) interact with the 
 
 ## 5.4 Flow Chart Diagram
 It is a pictorial representation of the algorithm that increases the readability of the program
-![Screenshot 2025-05-19 155251](https://github.com/user-attachments/assets/76227faa-2abc-4e08-9d52-b4a91cd98e2e)
+![Screenshot 2025-05-22 142613](https://github.com/user-attachments/assets/c4f13644-26c7-48bb-8af7-a2013d7d9651)
+
